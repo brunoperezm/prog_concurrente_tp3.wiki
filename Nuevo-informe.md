@@ -68,7 +68,11 @@ START_SERVICE_1
 END_SERVICE_RATE_1
 POWER_DOWN_THRESHOLD_1
 ```
+Para el primer grupo de invariantes (los 3 órdenes), el mapa de la regex, queda así
 
+![Mapa de regex para primer invariante](https://user-images.githubusercontent.com/6274052/76689523-83cfc700-6615-11ea-860b-41fa55455414.png)
 
-
-
+siendo la expresión regular creada, la siguiente
+```regex
+ARRIVAL_RATE,(.*?)START_BUFFER_1,(.*?)(?:START_SERVICE_1,(.*?)(?:END_SERVICE_1,(.*?)CONSUME_PENDING_TASK_TOKEN_1|CONSUME_PENDING_TASK_TOKEN_1,(.*?)END_SERVICE_1)|CONSUME_PENDING_TASK_TOKEN_1,(.*?)START_SERVICE_1,(.*?)END_SERVICE_1)
+```
