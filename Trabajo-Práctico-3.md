@@ -13,3 +13,6 @@
    3. [Política]()
    4. [Extras]()
 4. [Invariantes T](https://github.com/brunoperezm/prog_concurrente_tp3/wiki/Invariantes-T)
+5. [Análisis]()
+    1. [Temporal]()
+    2. [De Funcionamiento]()
