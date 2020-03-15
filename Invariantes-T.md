@@ -80,7 +80,10 @@ ARRIVAL_RATE,(.*?)START_BUFFER_1,(.*?)(?:START_SERVICE_1,(.*?)(?:END_SERVICE_1,(
 ## Approach del último arrival rate
 
 Luego nos dimos cuenta que si empezamos matcheando desde el primer arrival rate el patrón detecta incorrectamente la invariante.
-**TODO: poner ejemplo**
+
+En la imagen se puede observar como, al tener dos invariantes anidadas, el patrón no logra matchearlas correctamente. La primer invariante, que comienza con el primer ARRIVAL_RATE, debería terminar con el último END_SERVICE_RATE_1. Sin embargo, es detectado como si terminara con el primero, el cual corresponde a la segunda.
+
+![](https://user-images.githubusercontent.com/6274052/76709272-5d289380-66dc-11ea-8672-127b888f8980.png)
 
 Entonces cambiamos el patrón para que empiece a matchear la última coincidiencia de arrival rate, con la expresión resultante siendo:
 ```regex
