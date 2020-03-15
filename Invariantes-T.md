@@ -104,4 +104,18 @@ Se puede visualizar aquí: https://www.debuggex.com/r/YyjNMVwEjgDRgdxQ
 ![image](https://user-images.githubusercontent.com/1294391/76710579-708d2c00-66e7-11ea-80c3-1dc6002390cf.png)
 
 
+## Pruebas sobre el la red andando
+
+Se muestran las pruebas de T-Invariantes variando las siguiente condiciones
+* Tareas totales a despachar
+* Arrival rate [alfa millis, beta millis]
+* Service rate 1 [alta millis, beta millis]
+* Service rate 2 [alfa millis, beta millis]
+
+
+### Prueba 1
+* Tareas totales a despachar = 100
+* Arrival rate = [1,10000]
+* Service rate 1 = [20,1000]
+* Service rate 2  [20,1000]
 
