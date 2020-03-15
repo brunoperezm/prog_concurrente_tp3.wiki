@@ -99,3 +99,9 @@ Podemos observar, utilizando el ejemplo anterior, como ahora sí matchea correct
 
 ![](https://user-images.githubusercontent.com/6274052/76709312-a1b42f00-66dc-11ea-83d9-f089c90e33ee.png)
 
+## Expresión Regular finalizada:
+Se puede visualizar aquí: https://www.debuggex.com/r/YyjNMVwEjgDRgdxQ
+![image](https://user-images.githubusercontent.com/1294391/76710579-708d2c00-66e7-11ea-80c3-1dc6002390cf.png)
+
+
+
