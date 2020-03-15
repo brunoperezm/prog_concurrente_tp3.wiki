@@ -1,6 +1,7 @@
 Invariantes T
 Lo primero que hicimos fue usar el análisis de invariantes de PIPE para obtener las transiciones que pertenecían a cada invariante. Luego, analizamos la red para obtener el orden, donde descubrimos que hay varios órdenes en los que se pueden suceder cada uno de los invariantes. Para la primer invariante, nos quedó el siguiente árbol
-![Arbol de transiciones posibles](https://user-images.githubusercontent.com/1294391/76688955-7cf28580-6610-11ea-8f93-2e423ffdbfb2.jpg)
+
+![https://drive.google.com/file/d/1XqSpR-Iw3b16iHqCFL1fYtD6ttzfxIRp/view?usp=sharing](https://user-images.githubusercontent.com/1294391/76710735-b4346580-66e8-11ea-8531-3b14b3f9fed1.png)
 
 
 Las invariantes de transiciones que buscaremos quedan así:
