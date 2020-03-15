@@ -77,8 +77,10 @@ siendo la expresión regular creada, la siguiente
 ARRIVAL_RATE,(.*?)START_BUFFER_1,(.*?)(?:START_SERVICE_1,(.*?)(?:END_SERVICE_1,(.*?)CONSUME_PENDING_TASK_TOKEN_1|CONSUME_PENDING_TASK_TOKEN_1,(.*?)END_SERVICE_1)|CONSUME_PENDING_TASK_TOKEN_1,(.*?)START_SERVICE_1,(.*?)END_SERVICE_1)
 ```
 
+## Approach del último arrival rate
 
 Luego nos dimos cuenta que si empezamos matcheando desde el primer arrival rate el patrón detecta incorrectamente la invariante.
+**TODO: poner ejemplo**
 
 Entonces cambiamos el patrón para que empiece a matchear la última coincidiencia de arrival rate, con la expresión resultante siendo:
 ```regex
@@ -87,3 +89,4 @@ Entonces cambiamos el patrón para que empiece a matchear la última coincidienc
 
 Y el arbol:
 ![](https://user-images.githubusercontent.com/1294391/76709217-cbb92180-66db-11ea-94a3-28c5c55486a9.png)
+
