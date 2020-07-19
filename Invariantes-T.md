@@ -1,5 +1,10 @@
 Invariantes T
-Lo primero que hicimos fue usar el análisis de invariantes de PIPE para obtener las transiciones que pertenecían a cada invariante. Luego, analizamos la red para obtener el orden, donde descubrimos que hay varios órdenes en los que se pueden suceder cada uno de los invariantes. Para la primer invariante, nos quedó el siguiente árbol
+Lo primero que hicimos fue usar el análisis de invariantes de PIPE para obtener las transiciones que pertenecían a cada invariante. 
+![image](https://user-images.githubusercontent.com/1294391/87883624-1840a080-c9df-11ea-90e1-7af7c849a952.png)
+Resultado de análisis de T-invariante del software PIPE.
+Lo que nos dice este resultado es que hay 4 invariantes, pero no nos aclara el orden de las transiciones que forman cada invariante.
+En consecuencia analizamos la red para obtener el orden y descubrimos que para alguno de los invariantes puede haber más de un orden en los que se pueden suceder. 
+Por ejemplo, para la primer invariante nos quedó el siguiente árbol:
 
 ![https://drive.google.com/file/d/1XqSpR-Iw3b16iHqCFL1fYtD6ttzfxIRp/view?usp=sharing](https://user-images.githubusercontent.com/1294391/76710781-f5c51080-66e8-11ea-8175-4cf28fcd8976.png)
 
